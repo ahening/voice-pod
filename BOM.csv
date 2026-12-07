@@ -1,4 +1,3 @@
-```csv
 Name,Function,Link,Cost,Quantity,Distributor
 ESP32 DevKit (WiFi),Main Processing Unit,https://www.berrybase.de/waveshare-esp32-h2-dev-kit-n4-risc-v-32-bit-96mhz-matter-thread-bt5-zigbee-usb-c-ohne-header,0,1,Owned
 INMP441 I2S MEMS Microphone,Audio Input,https://www.berrybase.de/inmp441-mems-omnidirektionales-mikrofonmodul-i2s-interface,3.10,1,BerryBase
