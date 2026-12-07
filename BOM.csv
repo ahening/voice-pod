@@ -1,4 +1,3 @@
-csv
 Name,Function,Link,Cost,Quantity,Distributor
 ESP32 DevKit (WiFi),Main Processing Unit,https://www.berrybase.de/waveshare-esp32-h2-dev-kit-n4-risc-v-32-bit-96mhz-matter-thread-bt5-zigbee-usb-c-ohne-header,0,1,Owned
 INMP441 I2S MEMS Microphone,Audio Input,https://www.berrybase.de/inmp441-mems-omnidirektionales-mikrofonmodul-i2s-interface,3.10,1,BerryBase
@@ -9,6 +8,3 @@ NeoPixel WS2812 Breakout LED,Status Feedback,https://www.berrybase.de/neopixel-b
 3.7V 1000mAh LiPo Battery,Power Supply,https://www.amazon.de/Wiederaufladbarer-Ph1-25-Anschluss-Integrierter-Schutzschaltkreis-elektronische/dp/B0DPZLNQ2C,8.99,1,Amazon
 4in1 LiPo Charger & 5V/2A Boost Module,Charging Protection and 5V Step-Up,https://www.berrybase.de/4in1-lade-entlade-schutzschaltungs-spannungswandler-modul-fuer-3-7v-lithium-akkus-5v-2a,4.80,1,BerryBase
 Subminiature Toggle Switch (2-Pin),Power Switch,https://www.berrybase.de/subminiatur-kippschalter-2-pin-ein-aus,0.60,1,BerryBase
-[span_13](start_span)[span_13](end_span)[span_14](start_span)[span_14](end_span)[span_15](start_span)[span_15](end_span)[span_16](start_span)[span_16](end_span)[span_17](start_span)[span_17](end_span)[span_18](start_span)[span_18](end_span)[span_19](start_span)[span_19](end_span)[span_20](start_span)[span_20](end_span)[span_21](start_span)[span_21](end_span)
-
----
