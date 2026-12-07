@@ -2,12 +2,9 @@
 
 A minimalist pocket AI companion built for natural back-and-forth conversations, follow-ups, and targeted advice with personal context.
 
-## Idea
-Instead of unlocking a phone or getting generic one-off replies, you press a button and talk with an AI that knows your context, asks follow-ups, and helps you think through problems and projects.
+## Description
 
-## Plan
-- Minimalist pocket enclosure (CAD + 3D print) and solid push-to-talk feel
-- Audio input/output, status feedback, and conversational AI backend with personal context
+This is a minimalist pocket AI voice companion built around clean product design, natural back-and-forth conversations, and personal context. Instead of unlocking a phone or getting generic one-off replies, you hold a push-to-talk button, speak into an I2S MEMS microphone, and get spoken responses back through a mini speaker and I2S audio amplifier. A single WS2812B LED gives clear visual feedback for idle, listening, thinking, and speaking states. It is powered by a 3.7V LiPo battery combined with a 4in1 charging, protection, and 5V step-up module, plus a physical power switch, all housed in a compact CAD/3D-printed enclosure.
 
 ## BOM
 
